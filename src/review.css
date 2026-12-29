@@ -1,0 +1,23 @@
+#deepPreview{background:#121b34;color:#e9edff;padding:12px 0;border-radius:12px;font:13px/1.75 Consolas,monospace;tab-size:4;position:relative}
+.kmLine{display:block;width:max-content;min-width:100%;padding-right:16px}
+.kmNum{display:inline-block;min-width:62px;padding-right:16px;text-align:right;color:#96a6cc;user-select:none}
+.kmHit{background:#403780;box-shadow:inset 4px 0 #b5aaff}
+.tok0{color:#a3b6c8}.tok1{color:#90ebcc}.tok2{color:#d7abff}.tok3{color:#ffd491}.tok4{color:#90cdff}
+.kmDraft{line-height:1.65;overflow-wrap:anywhere;white-space:normal;color:#23304b}
+.kmDraft h3{font-size:17px;margin:22px 0 6px;color:#232e55}
+.kmDraft p,.kmDraft li{margin:6px 0;color:inherit}
+.kmDraft code{background:#eeedff;color:#4939a8;border-radius:5px;padding:2px 4px}
+.kmDraft ul,.kmDraft ol{padding-left:22px}
+.kmDraft .kmRef{display:inline-flex;background:#efecff;color:#4835b4;font:600 12px system-ui;padding:2px 6px;min-height:0;border:1px solid #d8d3ff;border-radius:6px;vertical-align:baseline}
+.kmBad{color:#a63726}
+.kmTable{overflow:auto;margin:16px 0;border:1px solid #dfe3ef;border-radius:12px}
+.kmTable table{min-width:520px;width:100%;border-collapse:collapse}
+.kmTable td,.kmTable th{white-space:normal;padding:12px;vertical-align:top;overflow-wrap:normal}
+.kmTable th{background:#f3f5fb}
+.kmTiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 8px}
+.kmTiles div,.kmPriority{border-radius:9px;padding:6px 9px;font-weight:600}
+.kmTiles b{font-size:23px;display:block}
+.p0{background:#fff0eb;color:#a33522}.p1{background:#fff5df;color:#895308}.p2{background:#e1f6f2;color:#11675c}
+#deepOut>button{margin:14px 6px 0 0}
+#deepStatus{color:#494278;font-weight:600}
+#kmReturn[hidden]{display:none}
