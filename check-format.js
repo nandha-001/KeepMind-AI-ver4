@@ -1,0 +1,20 @@
+import vm from 'node:vm'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const s=fs.readFileSync('src/client.js','utf8')
+const c=vm.createContext({})
+vm.runInContext(s.slice(0,s.indexOf('const paths='))+s.slice(s.indexOf('function colorCode(')),c)
+const r=c.formattedDraft('**Technologies Used:**\n* <img onerror=bad>\n* **OpenCV**\n\n| Priority | Finding | Evidence | Suggested fix |\n|---|---|---|---|\n| High | A | [L1-L3] | check |\n| Medium | B | [L4] | check |\n| Low | C | [L20] | test |',[1,10],true)
+assert.equal(r.invalid,1);assert.equal(r.refs.size,2);assert.equal(r.missing,1)
+assert.equal(r.counts.join(','),'1,1,1')
+assert.match(r.html,/<h3.*>Technologies Used:/)
+assert.doesNotMatch(r.html,/<img/)
+assert.doesNotMatch(c.colorCode(['def x(): # <script>'],1),/<script>/)
+assert.match(c.formattedDraft('1. one\n2. two').html,/<ol>/)
+console.log('Draft formatting, escaping, priority counts, invalid citations passed')
+const group=c.formattedDraft('| Priority | Evidence |\n|---|---|\n'+['L81-L82','L98','L59-L65','L10, L36, L55, L67, L86','L123, L216','L43-L46'].map((s,i)=>'| '+['High','Medium','Medium','Low','Medium','High'][i]+' | ['+s+'] |').join('\n'),[1,220],true)
+assert.equal(group.refs.size,11)
+assert.equal(group.missing,0)
+assert.equal(group.counts.join(','),'2,3,1')
+assert.equal(c.formattedDraft('[L1-L2, L300]',[1,220]).invalid,1)
+console.log('6 rows, 11 links, 0 missing')
