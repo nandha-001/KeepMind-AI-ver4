@@ -1,5 +1,13 @@
 # KeepMind AI
 
+## V5 — Business Evidence Workspace
+
+**New:** [Try the public business intelligence demo](https://keepmind-lab-nk26.solarhoney256.chatgpt.site) · [Source and reproducible benchmark](business-evidence/)
+
+The companion V5 workspace extends engineering knowledge continuity to manufacturing, IT service and business operations. It uses transparent evidence retrieval, source excerpts, a conservative abstention gate, custom evaluation cases and human review. The bundled fictional regression suite achieved 26/27 correct case decisions versus 18/27 for a plain keyword baseline; this is not production accuracy. The original engineering version below is preserved.
+
+## V4 — Engineering knowledge continuity
+
 **How do you find the right file when the teammate who wrote it is away?**
 
 KeepMind lets developers attach practical notes to code, search for answers in everyday language and see which files might be affected by a change.
