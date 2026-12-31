@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Payments",
+    "owner": "Ananya",
+    "tickets": [
+      "checkout payment timed out",
+      "gateway timeout transaction failed",
+      "card charge declined"
+    ],
+    "incident": "Checkout requests time out after 2 seconds. The test gateway responds in 4 seconds.",
+    "options": [
+      "Set gateway timeout to 1 second",
+      "Set gateway timeout to 3 seconds",
+      "Set gateway timeout to 5 seconds"
+    ],
+    "hint": "Allow at least four seconds for the gateway to respond."
+  },
+  {
+    "name": "Database",
+    "owner": "Ravi",
+    "tickets": [
+      "database connection pool exhausted",
+      "sql query waiting",
+      "db connections full"
+    ],
+    "incident": "The pool has 4 slots. Eight simultaneous requests need a connection each.",
+    "options": [
+      "Set pool capacity to 8 slots",
+      "Set pool capacity to 6 slots",
+      "Set pool capacity to 2 slots"
+    ],
+    "hint": "Each active request needs one slot."
+  },
+  {
+    "name": "Notifications",
+    "owner": "Meera",
+    "tickets": [
+      "email queue stuck",
+      "notifications delayed",
+      "mail worker stopped"
+    ],
+    "incident": "60 emails are waiting. Each worker handles 20 per minute. Clear the queue in one minute.",
+    "options": [
+      "Start 2 workers",
+      "Start 3 workers",
+      "Start 1 worker"
+    ],
+    "hint": "Divide the backlog by the number each worker handles per minute."
+  },
+  {
+    "name": "Deployment",
+    "owner": "Arjun",
+    "tickets": [
+      "release deployment failed",
+      "build version broken",
+      "rollback error"
+    ],
+    "incident": "Build 13 fails its health check. Build 12 passed. Build 11 is incompatible.",
+    "options": [
+      "Restore build 11",
+      "Restore build 13",
+      "Restore build 12"
+    ],
+    "hint": "Restore the last healthy compatible build."
+  },
+  {
+    "name": "Inventory",
+    "owner": "Divya",
+    "tickets": [
+      "stock count stale",
+      "inventory cache outdated",
+      "product quantity incorrect"
+    ],
+    "incident": "The cache shows 25 units. The source of truth shows 19.",
+    "options": [
+      "Refresh cached stock to 25 units",
+      "Refresh cached stock to 19 units",
+      "Refresh cached stock to 0 units"
+    ],
+    "hint": "Copy the current quantity from the source of truth."
+  }
+]

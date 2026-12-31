@@ -1,5 +1,14 @@
 # KeepMind AI
 
+## V6 — Company accounts and evidence workspace
+
+[Product website](https://keepmind-lab-nk26.solarhoney256.chatgpt.site) · [Live guest demo](https://keepmind-lab-nk26.solarhoney256.chatgpt.site/demo) · [Login](https://keepmind-lab-nk26.solarhoney256.chatgpt.site/login) · [V6 source and tests](company-v6/)
+
+V6 adds a public product landing and recruiter demo, platform-managed authentication, email-bound one-use invitations, persistent D1 company records, three role-based access levels, evidence retrieval, personal history, review/audit records, profile settings, and downloadable reports. Each account is automatically scoped to its own company; the guest demo combines the fictional records without an industry selection screen. Local synthetic multi-tenant/API tests are included. This is a portfolio prototype, not a production security or accuracy certification.
+
+Run V6 locally using Node.js 24: `cd company-v6 && node dev.js` (guest demo) and `node company-test.js` (synthetic identities). Hosted authentication is platform-managed; local demo does not impersonate live accounts.
+
+
 ## V5 — Business Evidence Workspace
 
 **New:** [Try the public business intelligence demo](https://keepmind-lab-nk26.solarhoney256.chatgpt.site) · [Source and reproducible benchmark](business-evidence/)
